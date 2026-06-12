@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+	<xacro:macro name="fishbot_ros2_control">
+
+		<!-- 
+			新版 Gazebo Sim / ros_gz 使用 gz_ros2_control/GazeboSimSystem
+			不是旧的 gazebo_ros2_control/GazeboSystem
+		-->
+		<ros2_control name="FishBotGazeboSystem" type="system">
+			<hardware>
+				<plugin>gz_ros2_control/GazeboSimSystem</plugin>
+			</hardware>
+
+			<!-- 左轮关节 -->
+			<joint name="left_wheel_joint">
+				<command_interface name="velocity">
+					<param name="min">-10</param>
+					<param name="max">10</param>
+				</command_interface>
+
+				<state_interface name="position"/>
+				<state_interface name="velocity"/>
+			</joint>
+
+			<!-- 右轮关节 -->
+			<joint name="right_wheel_joint">
+				<command_interface name="velocity">
+					<param name="min">-10</param>
+					<param name="max">10</param>
+				</command_interface>
+
+				<state_interface name="position"/>
+				<state_interface name="velocity"/>
+			</joint>
+		</ros2_control>
+
+		<!-- 
+			新版 Gazebo Sim 插件
+			不是 libgazebo_ros2_control.so
+			而是 libgz_ros2_control-system.so
+		-->
+		<gazebo>
+			<plugin
+				filename="libgz_ros2_control-system.so"
+				name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+
+				<parameters>$(find fishbot_description)/config/fishbot_ros2_controller.yaml</parameters>
+
+			</plugin>
+		</gazebo>
+
+	</xacro:macro>
+
+</robot>

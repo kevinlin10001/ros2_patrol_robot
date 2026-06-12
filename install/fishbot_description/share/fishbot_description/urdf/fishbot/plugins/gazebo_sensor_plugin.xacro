@@ -1,0 +1,167 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+	<xacro:macro name="gazebo_sensor_plugin">
+		<!-- ========================= -->
+		<!-- 1. 激光雷达传感器 LaserScan -->
+		<!-- ========================= -->
+		<gazebo reference="laser_link">
+			<sensor name="laser_sensor" type="gpu_lidar">
+				<always_on>true</always_on>
+				<visualize>true</visualize>
+				<update_rate>20</update_rate>
+
+				<!-- Gazebo 侧发布的话题，后面通过 ros_gz_bridge 桥接为 ROS 2 的 /scan -->
+				<topic>/scan</topic>
+
+				<!-- 强制指定 ROS 2 LaserScan 中的 header.frame_id -->
+				<gz_frame_id>laser_link</gz_frame_id>
+
+				<pose>0 0 0 0 0 0</pose>
+
+				<lidar>
+					<scan>
+						<horizontal>
+							<samples>360</samples>
+							<resolution>1</resolution>
+							<min_angle>0.0</min_angle>
+							<max_angle>6.28318530718</max_angle>
+						</horizontal>
+					</scan>
+
+					<range>
+						<min>0.12</min>
+						<max>8.0</max>
+						<resolution>0.015</resolution>
+					</range>
+
+					<noise>
+						<type>gaussian</type>
+						<mean>0.0</mean>
+						<stddev>0.01</stddev>
+					</noise>
+				</lidar>
+			</sensor>
+		</gazebo>
+
+		<!-- ========================= -->
+		<!-- 2. IMU 惯性测量单元 -->
+		<!-- ========================= -->
+		<gazebo reference="imu_link">
+			<sensor name="imu_sensor" type="imu">
+				<always_on>true</always_on>
+				<update_rate>100</update_rate>
+				<visualize>true</visualize>
+
+				<!-- Gazebo 侧发布的话题，后面通过 ros_gz_bridge 桥接为 ROS 2 的 /imu -->
+				<topic>/imu</topic>
+
+				<!-- 强制指定 ROS 2 Imu 中的 header.frame_id -->
+				<gz_frame_id>imu_link</gz_frame_id>
+
+				<pose>0 0 0 0 0 0</pose>
+
+				<imu>
+					<!-- 角速度噪声 -->
+					<angular_velocity>
+						<x>
+							<noise type="gaussian">
+								<mean>0.0</mean>
+								<stddev>2e-4</stddev>
+								<bias_mean>0.0000075</bias_mean>
+								<bias_stddev>0.0000008</bias_stddev>
+							</noise>
+						</x>
+						<y>
+							<noise type="gaussian">
+								<mean>0.0</mean>
+								<stddev>2e-4</stddev>
+								<bias_mean>0.0000075</bias_mean>
+								<bias_stddev>0.0000008</bias_stddev>
+							</noise>
+						</y>
+						<z>
+							<noise type="gaussian">
+								<mean>0.0</mean>
+								<stddev>2e-4</stddev>
+								<bias_mean>0.0000075</bias_mean>
+								<bias_stddev>0.0000008</bias_stddev>
+							</noise>
+						</z>
+					</angular_velocity>
+
+					<!-- 线加速度噪声 -->
+					<linear_acceleration>
+						<x>
+							<noise type="gaussian">
+								<mean>0.0</mean>
+								<stddev>1.7e-2</stddev>
+								<bias_mean>0.1</bias_mean>
+								<bias_stddev>0.001</bias_stddev>
+							</noise>
+						</x>
+						<y>
+							<noise type="gaussian">
+								<mean>0.0</mean>
+								<stddev>1.7e-2</stddev>
+								<bias_mean>0.1</bias_mean>
+								<bias_stddev>0.001</bias_stddev>
+							</noise>
+						</y>
+						<z>
+							<noise type="gaussian">
+								<mean>0.0</mean>
+								<stddev>1.7e-2</stddev>
+								<bias_mean>0.1</bias_mean>
+								<bias_stddev>0.001</bias_stddev>
+							</noise>
+						</z>
+					</linear_acceleration>
+				</imu>
+			</sensor>
+		</gazebo>
+
+		<!-- ========================= -->
+		<!-- 3. 深度相机单元 -->
+		<!-- ========================= -->
+		<gazebo reference="camera_link">
+			<sensor name="camera_sensor" type="rgbd_camera">
+				<always_on>true</always_on>
+				<visualize>true</visualize>
+				<update_rate>10</update_rate>
+
+				<!-- Gazebo 侧基础话题名前缀 -->
+				<topic>/camera</topic>
+
+				<!-- 强制指定 ROS 2 CameraInfo 和 Image 中的 header.frame_id -->
+				<gz_frame_id>camera_link</gz_frame_id>
+
+				<pose>0 0 0 0 0 0</pose>
+
+				<camera>
+					<horizontal_fov>1.5009831567</horizontal_fov>
+
+					<image>
+						<width>800</width>
+						<height>600</height>
+						<format>R8G8B8</format>
+					</image>
+
+					<clip>
+						<near>0.1</near>
+						<far>8.0</far>
+					</clip>
+
+					<distortion>
+						<k1>0.0</k1>
+						<k2>0.0</k2>
+						<k3>0.0</k3>
+						<p1>0.0</p1>
+						<p2>0.0</p2>
+						<center>0.5 0.5</center>
+					</distortion>
+				</camera>
+			</sensor>
+		</gazebo>
+
+	</xacro:macro>
+</robot>

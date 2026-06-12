@@ -1,0 +1,11 @@
+{
+  "package_name": "autopartol_interfaces",
+  "output_dir": "/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_interfaces/rosidl_generator_type_description/autopartol_interfaces",
+  "idl_tuples": [
+    "/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_interfaces/rosidl_adapter/autopartol_interfaces:srv/SpeachText.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

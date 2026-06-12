@@ -1,0 +1,38 @@
+colcon build
+source install/setup.bash
+
+# 终端2：启动 Gazebo / 机器人 / 控制器
+ros2 launch fishbot_description gazebo_sim.launch.py
+
+# 终端2：启动 Nav2
+ros2 launch fishbot_navigation2 navigation2.launch.py
+
+# 终端3：启动转换节点
+ros2 run fishbot_navigation2 cmd_vel_to_stamped.py
+
+# 检查
+ros2 topic info /cmd_vel -v
+===============================
+Type: geometry_msgs/msg/Twist
+Publisher: collision_monitor 或 controller_server
+Subscription: cmd_vel_to_stamped
+===============================
+
+ros2 topic info /fishbot_diff_drive_controller/cmd_vel -v
+===============================
+Type: geometry_msgs/msg/TwistStamped
+
+Publisher count: 1
+Node name: cmd_vel_to_stamped
+
+Subscription count: 1
+Node name: fishbot_diff_drive_controller
+
+不要看到
+Type: ['geometry_msgs/msg/Twist', 'geometry_msgs/msg/TwistStamped']
+===============================
+
+# 关掉relay
+pkill -f "topic_tools relay"
+pkill -f relay
+ros2 node list | grep relay

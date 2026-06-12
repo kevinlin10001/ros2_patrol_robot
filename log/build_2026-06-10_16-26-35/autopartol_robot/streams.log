@@ -1,0 +1,45 @@
+[0.487s] Invoking command in '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/src/autopartol_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopartol_robot build --build-base /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build install --record /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/install.log --single-version-externally-managed install_data
+[0.618s] running egg_info
+[0.619s] creating ../../build/autopartol_robot/autopartol_robot.egg-info
+[0.627s] writing ../../build/autopartol_robot/autopartol_robot.egg-info/PKG-INFO
+[0.627s] writing dependency_links to ../../build/autopartol_robot/autopartol_robot.egg-info/dependency_links.txt
+[0.628s] writing entry points to ../../build/autopartol_robot/autopartol_robot.egg-info/entry_points.txt
+[0.628s] writing requirements to ../../build/autopartol_robot/autopartol_robot.egg-info/requires.txt
+[0.628s] writing top-level names to ../../build/autopartol_robot/autopartol_robot.egg-info/top_level.txt
+[0.628s] writing manifest file '../../build/autopartol_robot/autopartol_robot.egg-info/SOURCES.txt'
+[0.646s] reading manifest file '../../build/autopartol_robot/autopartol_robot.egg-info/SOURCES.txt'
+[0.646s] writing manifest file '../../build/autopartol_robot/autopartol_robot.egg-info/SOURCES.txt'
+[0.646s] running build
+[0.647s] running build_py
+[0.647s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build
+[0.647s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib
+[0.647s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot
+[0.647s] copying autopartol_robot/speaker.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot
+[0.647s] copying autopartol_robot/partol_node.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot
+[0.647s] copying autopartol_robot/__init__.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot
+[0.647s] running install
+[0.650s] running install_lib
+[0.659s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot
+[0.659s] copying /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot/speaker.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot
+[0.659s] copying /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot/partol_node.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot
+[0.659s] copying /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build/lib/autopartol_robot/__init__.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot
+[0.659s] byte-compiling /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot/speaker.py to speaker.cpython-312.pyc
+[0.659s] byte-compiling /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot/partol_node.py to partol_node.cpython-312.pyc
+[0.660s] byte-compiling /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot/__init__.py to __init__.cpython-312.pyc
+[0.660s] running install_data
+[0.661s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/ament_index
+[0.661s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/ament_index/resource_index
+[0.661s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/ament_index/resource_index/packages
+[0.661s] copying resource/autopartol_robot -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/ament_index/resource_index/packages
+[0.661s] copying package.xml -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/autopartol_robot
+[0.661s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/autopartol_robot/config
+[0.661s] copying config/partol_config.yaml -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/autopartol_robot/config
+[0.661s] creating /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/autopartol_robot/launch
+[0.661s] copying launch/autopartol.launch.py -> /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/share/autopartol_robot/launch
+[0.661s] running install_egg_info
+[0.670s] Copying ../../build/autopartol_robot/autopartol_robot.egg-info to /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages/autopartol_robot-0.0.0-py3.12.egg-info
+[0.670s] running install_scripts
+[0.732s] Installing partol_node script to /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/autopartol_robot
+[0.732s] Installing speaker script to /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/autopartol_robot
+[0.732s] writing list of installed files to '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/install.log'
+[0.745s] Invoked command in '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/src/autopartol_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/autopartol_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopartol_robot build --build-base /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/build install --record /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/autopartol_robot/install.log --single-version-externally-managed install_data

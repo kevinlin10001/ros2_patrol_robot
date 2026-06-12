@@ -1,0 +1,23 @@
+[0.469s] Invoking command in '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/src/fishbot_application': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/fishbot_application/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/build install --record /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/install.log --single-version-externally-managed install_data
+[0.620s] running egg_info
+[0.639s] writing ../../build/fishbot_application/fishbot_application.egg-info/PKG-INFO
+[0.639s] writing dependency_links to ../../build/fishbot_application/fishbot_application.egg-info/dependency_links.txt
+[0.639s] writing entry points to ../../build/fishbot_application/fishbot_application.egg-info/entry_points.txt
+[0.639s] writing requirements to ../../build/fishbot_application/fishbot_application.egg-info/requires.txt
+[0.640s] writing top-level names to ../../build/fishbot_application/fishbot_application.egg-info/top_level.txt
+[0.661s] reading manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[0.661s] adding license file 'LICENSE'
+[0.661s] writing manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[0.662s] running build
+[0.662s] running build_py
+[0.662s] running install
+[0.665s] running install_lib
+[0.675s] running install_data
+[0.675s] running install_egg_info
+[0.686s] removing '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/fishbot_application/lib/python3.12/site-packages/fishbot_application-0.0.0-py3.12.egg-info' (and everything under it)
+[0.686s] Copying ../../build/fishbot_application/fishbot_application.egg-info to /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/fishbot_application/lib/python3.12/site-packages/fishbot_application-0.0.0-py3.12.egg-info
+[0.687s] running install_scripts
+[0.765s] Installing get_robot_pose script to /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/fishbot_application/lib/fishbot_application
+[0.765s] Installing init_robot_pose script to /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/fishbot_application/lib/fishbot_application
+[0.765s] writing list of installed files to '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/install.log'
+[0.778s] Invoked command in '/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/src/fishbot_application' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/install/fishbot_application/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/build install --record /home/zhongjiechiye/Documents/robot_learning/chapter7/chapt7_ws/build/fishbot_application/install.log --single-version-externally-managed install_data

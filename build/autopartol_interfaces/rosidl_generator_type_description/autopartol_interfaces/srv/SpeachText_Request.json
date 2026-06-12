@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "autopartol_interfaces/srv/SpeachText_Request",
+      "fields": [
+        {
+          "name": "text",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "autopartol_interfaces/srv/SpeachText_Request",
+      "hash_string": "RIHS01_cf6e8a55309a713698ea1b6abdaa68f9709ba14b68757a76e7ad7000bd24bc57"
+    }
+  ]
+}
